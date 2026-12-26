@@ -164,6 +164,20 @@ export function TemplateContent(props: TemplateContentProps) {
                             </Alert>
                         )}
 
+                    {/* VISI: sign-up accepts only UTRGV addresses, so say it before the form. */}
+                    {kcContext.pageId === "register.ftl" && (
+                        <p className="text-sm text-muted-foreground">
+                            Use your @utrgv.edu email. Other addresses can’t sign up here.
+                            Don’t have one?{" "}
+                            <a
+                                href="https://access.visiutrgv.org/request"
+                                className="text-foreground underline underline-offset-4 hover:text-primary"
+                            >
+                                Request a VISI account
+                            </a>
+                            .
+                        </p>
+                    )}
                     {socialProvidersNode}
                     {children}
 
