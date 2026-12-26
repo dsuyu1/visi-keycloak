@@ -15,8 +15,8 @@ const { I18nProvider, useI18n } = i18nBuilder
     .withCustomTranslations({
         en: {
             welcomeMessage: "Build with your community.",
-            loginAccountTitle: "Sign in to your account",
-            registerTitle: "Register a new account",
+            loginAccountTitle: "Sign in to your VISI account",
+            registerTitle: "Create your VISI account",
             noAccount: "Don't have an account?",
             doRegister: "Sign up",
             "organization.selectTitle": "Choose Your Organization",

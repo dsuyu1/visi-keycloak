@@ -57,7 +57,7 @@ export function TemplateContent(props: TemplateContentProps) {
     ) ? (
         <h1
             className={
-                kcContext.pageId === "login.ftl"
+                ["login.ftl", "register.ftl"].includes(kcContext.pageId)
                     ? "text-[clamp(1.375rem,2vw,1.625rem)] leading-tight font-semibold tracking-tight"
                     : "text-[clamp(2rem,3.35vw,3.2rem)] leading-[1.06] font-semibold tracking-[-0.057em]"
             }
@@ -223,6 +223,20 @@ export function TemplateContent(props: TemplateContentProps) {
                             >
                                 Request a VISI account
                             </a>
+                        </p>
+                    )}
+
+                    {/* VISI: whose page this is, since its address isn't visiutrgv.org. */}
+                    {[
+                        "login.ftl",
+                        "login-username.ftl",
+                        "login-password.ftl",
+                        "login-reset-password.ftl",
+                        "register.ftl"
+                    ].includes(kcContext.pageId) && (
+                        <p className="border-t pt-4 text-center text-xs text-muted-foreground">
+                            This sign-in page belongs to the Vaquero Information Security
+                            Initiative (VISI), a Texas nonprofit. It isn’t a UTRGV page.
                         </p>
                     )}
                 </div>
