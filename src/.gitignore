@@ -4,6 +4,8 @@
 # login/i18n.ts
 # login/components/Template/TemplateContent.tsx
 # login/components/Template/TemplateTopBar.tsx
+# login/pages/register/Form.tsx
+# login/pages/register/Page.tsx
 # login/components/Template/layouts/TwoColumnLayout.tsx
 # login/components/Template/theme/Themes.ts
 # === Owned files end =====
@@ -157,10 +159,8 @@
 /login/pages/logout-confirm/index.ts
 /login/pages/logout-confirm/Page.stories.tsx
 /login/pages/logout-confirm/Page.tsx
-/login/pages/register/Form.tsx
 /login/pages/register/index.ts
 /login/pages/register/Page.stories.tsx
-/login/pages/register/Page.tsx
 /login/pages/register/TermsAcceptance.tsx
 /login/pages/saml-post-form/index.ts
 /login/pages/saml-post-form/Page.stories.tsx
